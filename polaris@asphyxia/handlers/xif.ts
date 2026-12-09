@@ -30,6 +30,8 @@ import {
   pickGachaItem,
   UNLOCK_MUSIC_IDS,
   isUnlockSongs,
+  isUnlockCustomize,
+  getUnlockItems,
   getShopGoods,
   getDemos,
   getMstPatch,
@@ -201,6 +203,29 @@ function playerDataBody(profile: any, ver: number): any {
   } catch { }
   if (isUnlockSongs()) {
     out.usr_unlock_music = { music: fullUnlockMusic(ver) };
+  }
+  // Result backgrounds (2026032300+) / custom BGM (2026061500+) are owned
+  // through usr_item, and the BGM items are never handed out by any master.
+  // Add the missing ones to the response only; the stored balances are
+  // untouched, so turning the option off locks them again.
+  if (isUnlockCustomize()) {
+    const unlock = getUnlockItems(ver);
+    if (unlock.length) {
+      const rows = readListRows(out.usr_item).rows.slice();
+      const owned = new Set(rows.filter((r: any) => X.numOf(r, "count") > 0).map((r: any) => X.strOf(r, "item_id")));
+      for (const id of unlock) {
+        if (owned.has(id)) continue;
+        const i = rows.findIndex((r: any) => X.strOf(r, "item_id") === id);
+        const row = {
+          item_id: K.ITEM("str", id),
+          count: K.ITEM("s32", 1),
+          income: K.ITEM("s32", 1),
+          expense: K.ITEM("s32", i >= 0 ? X.numOf(rows[i], "expense") : 0),
+        };
+        if (i >= 0) rows[i] = row; else rows.push(row);
+      }
+      out.usr_item = { item: rows };
+    }
   }
   // Goods campaign wins (2026012100+). The client never uploads this list;
   // it is server state written by usr.draw_goods_gacha and decides whether

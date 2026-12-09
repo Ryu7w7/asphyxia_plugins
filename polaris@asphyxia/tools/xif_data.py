@@ -10,7 +10,10 @@ every new build needs its own seeds under data/<version>/.
     # 2) build data/<version>/ from those tables
     python tools/xif_data.py build <masters dir>  data/2026012100
 
-`build` writes musics.json, gacha.json, events.json, demo.json and mst_patch.csv.
+`build` writes musics.json, gacha.json, events.json, demo.json and mst_patch.csv
+(plus unlock_items.json on builds with result backgrounds / custom BGM).
+Update packages only ship the master bundles that changed: dump the previous
+full build, copy the update's CSVs over it, and build from the merged folder.
 Event selection reuses data/events.json as the baseline (feature / matching /
 season flags and the login bonus boards that were opened there) and adds every
 event the new masters reference, so the result is a superset of the old build.
@@ -188,12 +191,30 @@ def build_events(m, baseline):
     for r in table(m, "LogboExchangeEntryMaster"):
         if enabled(r, "Enabled"):
             add(r["EventId"])
+    # result backgrounds (2026032300+) and home/result BGM (2026061500+)
+    for name in ("ResultBgMaster", "ResultBgAcquireConditionMaster", "CustomBgmMaster"):
+        for r in table(m, name):
+            if enabled(r, "enabled"):
+                add(r.get("required_event_id", ""))
     return {"events": out}
 
 
 def build_demos(m):
     rows = [r for r in table(m, "DemoMovieMaster") if r["demo_type"] == "MusicPreview" and enabled(r, "enable")]
     return {"demos": [{"demo_type": 0, "path": r["movie_url"]} for r in sorted(rows, key=lambda r: r["movie_url"])]}
+
+
+def build_unlock_items(m):
+    """Items that own a result background (2026032300+) or home/result BGM
+    (2026061500+). The client only checks the item is in usr_item, and no
+    master hands out the BGM ones, so the plugin can grant them on usr.get."""
+    items = []
+    for name in ("ResultBgMaster", "CustomBgmMaster"):
+        for r in table(m, name):
+            iid = (r.get("required_item_id") or "").strip()
+            if iid and enabled(r, "enabled") and iid not in items:
+                items.append(iid)
+    return {"items": items}
 
 
 def build_patch(m):
@@ -231,6 +252,9 @@ def build(masters, out, baseline_path):
         "events.json": build_events(masters, baseline),
         "demo.json": build_demos(masters),
     }
+    unlock = build_unlock_items(masters)
+    if unlock["items"]:
+        parts["unlock_items.json"] = unlock
     for name, obj in parts.items():
         write_json(os.path.join(out, name), obj)
     patch, n = build_patch(masters)

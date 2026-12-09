@@ -44,6 +44,15 @@ export function register(): void {
   } catch {}
 
   try {
+    R.Config("XIF_UNLOCK_CUSTOMIZE", {
+      name: "Unlock Result BG / BGM",
+      desc: "2026032300+: usr.get also hands out every result background and home/result BGM item of the build (response only, saved items are untouched).",
+      type: "boolean",
+      default: true,
+    });
+  } catch {}
+
+  try {
     R.DataFile("data/musics.json", {
       name: "Song catalog (musics.json)",
       desc: "Optional song/chart catalog. Without it the server boots with an empty list. See README for the CSV-import format.",

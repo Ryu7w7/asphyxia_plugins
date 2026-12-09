@@ -440,6 +440,11 @@ export interface GachaSeed {
 
 export const VERSION_2025070800 = 2025070800;
 export const VERSION_2026012100 = 2026012100;
+// 2026032300 (result backgrounds) and 2026061500 (home/result BGM) keep the
+// 2026012100 protocol; they only add usr_main_option fields (echoed) and
+// master tables, served from data/<release>/.
+export const VERSION_2026032300 = 2026032300;
+export const VERSION_2026061500 = 2026061500;
 export const DEFAULT_VERSION = VERSION_2025070800;
 
 export function xifVersion(info: any): number {
@@ -567,7 +572,15 @@ export function reloadStaticData(): void {
     getShopGoods(ver);
     getDemos(ver);
     getMstPatch(ver);
+    getUnlockItems(ver);
   }
+}
+
+// Items that own result backgrounds / custom BGM in this build
+// (data/<release>/unlock_items.json). Granted on usr.get when
+// XIF_UNLOCK_CUSTOMIZE is on; empty for builds without those features.
+export function getUnlockItems(ver: number = DEFAULT_VERSION): string[] {
+  return seedList<string>(ver, "unlock_items.json", "items");
 }
 
 export interface DemoSeed { demo_type: number; path: string; }
@@ -634,6 +647,15 @@ export const UNLOCK_MUSIC_IDS: number[] = (() => {
   ids.push(99900, 99901);
   return ids;
 })();
+
+export function isUnlockCustomize(): boolean {
+  try {
+    const v = U.GetConfig("XIF_UNLOCK_CUSTOMIZE");
+    if (v == null) return true;
+    const s = String(v).trim().toLowerCase();
+    return !(s === "0" || s === "false" || s === "no" || s === "off");
+  } catch { return true; }
+}
 
 export function isUnlockSongs(): boolean {
   try {
