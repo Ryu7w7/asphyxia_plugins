@@ -3,7 +3,7 @@
 **Plugin Version:** 3.2.1a
 - Check for newer plugin versions [here](https://github.com/22vv0/asphyxia_plugins/releases?q=mdx&expanded=true).
 
-**Supported game versions:** WORLD (2026032400)
+**Supported game versions:** WORLD (2026022400, 2026032400, 2026052600)
 
 **Required Asphyxia Core version** [1.50c](https://github.com/asphyxia-core/asphyxia-core.github.io/releases/tag/v1.50) and above
 
@@ -13,6 +13,14 @@
 
 Changelog
 ===========
+
+### WORLD 2026052600
+
+- Added 13 new songs: ポルカドット・ダンス・ガール, Stars In The Sky, Miles on It, Silent Flame,Never Fade, Proof of the existence, 魄, 幸せのマ法は解けなイ.*・.+ ☆, はるかぜリスタート！, 電幻圏, MYSTIC CUBE, Dual Bladez, neu (STARDOM Remix), 少女、摩天楼へ. They are unlocked, as their events and packs are not available on the server. glacia (STARDOM Remix) is in the musicdb but not released yet, so it is left out
+- Added the new CHALLENGE charts of KEEP ON MOVIN', CUTIE CHASER, Abyss, サナ・モレッテ・ネ・エンテ, TSUGARU, The legend of MAX, Forever Sunshine, Mind Parasite, 怒れる大きな白い馬 and volcano (unlocked)
+- Brought in the missing 2026022400 data: 打打打打打打打打打打 and Din Don Dan (にじさんじダンス部 ver.), 44 CHALLENGE charts and the CHALLENGE levels of 7 more songs and MODEL FT2 Miracle Version
+- Previous Advance play songs are now unlocked
+- Fixed the DP levels of 38738 (one level was missing, shifting the DP charts)
 
 ### WORLD
 
