@@ -1173,14 +1173,16 @@ export const playerdataload: EPR = async (info, data, send) => {
 
     let userCustomize = []
     let customize = await DB.Find<CustomizeWorld>(refid, {collection: 'customize3'})
+    // 2026042100 added the Shiranui Flare items; older versions don't have them, so keep them out of random
+    const hasFlareCust = parseInt(info.model.split(':')[4]) >= 2026042100
     const defCustIds = [
-      Array.from({ length: 102 }, (_, index) => index + 1).concat([100001, 100002, 100003, 100004, 100005, 100006, 100007]),
-      Array.from({ length: 58 }, (_, index) => index + 1),
-      Array.from({ length: 51 }, (_, index) => index + 1),
-      Array.from({ length: 74 }, (_, index) => index + 1),
-      Array.from({ length: 90 }, (_, index) => index + 1),
-      Array.from({ length: 87 }, (_, index) => index + 1),
-      Array.from({ length: 105 }, (_, index) => index + 1)
+      Array.from({ length: hasFlareCust ? 108 : 102 }, (_, index) => index + 1).concat([100001, 100002, 100003, 100004, 100005, 100006, 100007]),
+      Array.from({ length: hasFlareCust ? 61 : 58 }, (_, index) => index + 1),
+      Array.from({ length: hasFlareCust ? 52 : 51 }, (_, index) => index + 1),
+      Array.from({ length: hasFlareCust ? 77 : 74 }, (_, index) => index + 1),
+      Array.from({ length: hasFlareCust ? 93 : 90 }, (_, index) => index + 1),
+      Array.from({ length: hasFlareCust ? 94 : 87 }, (_, index) => index + 1),
+      Array.from({ length: hasFlareCust ? 112 : 105 }, (_, index) => index + 1)
     ]
 
     customize.forEach(cus => {

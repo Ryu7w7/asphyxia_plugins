@@ -367,6 +367,9 @@ export function register() {
 }
 
 async function updateWorldLeague() {
+  // remove league data with no id, left by an old bug that broke the login
+  await DB.Remove<LeagueWorld>(null, {collection: 'league3', id: { $exists: false } } as any)
+
   for(const league of LEAGUE_WORLD) {
     for(const leagueClass of [1,2,3]) {
       let curLeagueRes = await DB.FindOne<LeagueResultWorld>({collection: 'leagueresult3', id: league.id, class: leagueClass })

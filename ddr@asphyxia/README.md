@@ -1,6 +1,6 @@
 # DanceDanceRevolution
 
-**Plugin Version:** 3.2.1a
+**Plugin Version:** 3.2.3
 - Check for newer plugin versions [here](https://github.com/22vv0/asphyxia_plugins/releases?q=mdx&expanded=true).
 
 **Supported game versions:** WORLD (2026022400, 2026032400, 2026052600)
@@ -20,10 +20,15 @@ Changelog
 - Added the new CHALLENGE charts of KEEP ON MOVIN', CUTIE CHASER, Abyss, サナ・モレッテ・ネ・エンテ, TSUGARU, The legend of MAX, Forever Sunshine, Mind Parasite, 怒れる大きな白い馬 and volcano (unlocked)
 - Brought in the missing 2026022400 data: 打打打打打打打打打打 and Din Don Dan (にじさんじダンス部 ver.), 44 CHALLENGE charts and the CHALLENGE levels of 7 more songs and MODEL FT2 Miracle Version
 - Previous Advance play songs are now unlocked
+- Added the CHALLENGE charts of Arcadia, DanRevoAthlon, Don't Stop The HYPERCORE, The Ashes of Boreas and バッドユース・アウェイク, with their EXTRA SAVIOR WORLD events (The 1st MUSIC CREATOR AUDITION CHALLENGE)
+- Added event data: EXTRA SAVIOR WORLD - The 5th and 6th MUSIC CREATOR AUDITION, GALAXY BRAVE - LUMINOUS and ROCK
+- Added the missing Advance play events that unlock the 2026022400 CHALLENGE charts
+- Added PREMIUM CUSTOMIZER 「不知火フレア」
 - Fixed the DP levels of 38738 (one level was missing, shifting the DP charts)
 
 ### WORLD
 
+- WORLD LEAGUE 15 (Duration: 2026/12/13-2027/01/11), with the updated league songs
 - WORLD LEAGUE 14 (Duration: 11/14-12/12)
 
 ### WORLD LEAGUE fixes
@@ -32,6 +37,7 @@ Changelog
 - Fixed bug where players' previous class aren't carried over to the next running season
 - Fixed silver class demotion rank border not being set properly
 - Fixed silver class promotion and demotion score borders being swapped
+- League data saved without an id is now removed on startup
 
 ### Fixes
 
@@ -40,6 +46,7 @@ Changelog
 ### WebUI
 
 - Added `Profile > League Data` page — check your League data from seasons 11 and above (**that is** if they haven't been overwritten yet)
+- Fixed the customize previews that did not load: the newest appeal boards, characters, backgrounds, lane backgrounds and lane covers had no image
 
 musicdb.xml Usage Guide
 ===========

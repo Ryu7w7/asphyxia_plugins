@@ -73,16 +73,16 @@ export const SONGS_WORLD = [
 	{ mcode: 38858, limited_ary: [2, 2, 2, 2, 2, -1, 2, 2, 2, 2], diffLv: [5, 11, 14, 16, 18, 0, 11, 14, 17, 18] },
 
 	// world league
-	{ mcode: 38600, limited_ary: [11, 11, 11, 11, -1, -1, 11, 11, 11, -1], diffLv: [4, 9, 12, 15, 0, 0, 9, 12, 15, 0] },
-	{ mcode: 38630, limited_ary: [11, 11, 11, 11, -1, -1, 11, 11, 11, -1], diffLv: [3, 6, 12, 15, 0, 0, 6, 11, 15, 0] },
-	{ mcode: 38732, limited_ary: [11, 11, 11, 11, -1, -1, 11, 11, 11, -1], diffLv: [3, 7, 10, 14, 0, 0, 6, 10, 14, 0] },
 	{ mcode: 38631, limited_ary: [11, 11, 11, 11, -1, -1, 11, 11, 11, -1], diffLv: [3, 6, 12, 14, 0, 0, 6, 12, 14, 0] },
-	{ mcode: 38725, limited_ary: [12, 12, 12, 12, -1, -1, 12, 12, 12, -1], diffLv: [2, 5, 11, 16, 0, 0, 5, 11, 17, 0] },
-	{ mcode: 38699, limited_ary: [12, 12, 12, 12, -1, -1, 12, 12, 12, -1], diffLv: [3, 6, 11, 14, 0, 0, 6, 11, 14, 0] },
-	{ mcode: 38698, limited_ary: [12, 12, 12, 12, -1, -1, 12, 12, 12, -1], diffLv: [2, 5, 9, 15, 0, 0, 5, 9, 15, 0] },
+	{ mcode: 38725, limited_ary: [11, 11, 11, 11, -1, -1, 11, 11, 11, -1], diffLv: [2, 5, 11, 16, 0, 0, 5, 11, 17, 0] },
+	{ mcode: 38699, limited_ary: [11, 11, 11, 11, -1, -1, 11, 11, 11, -1], diffLv: [3, 6, 11, 14, 0, 0, 6, 11, 14, 0] },
+	{ mcode: 38698, limited_ary: [11, 11, 11, 11, -1, -1, 11, 11, 11, -1], diffLv: [2, 5, 9, 15, 0, 0, 5, 9, 15, 0] },
 	{ mcode: 38792, limited_ary: [12, 12, 12, 12, -1, -1, 12, 12, 12, -1], diffLv: [4, 9, 13, 16, 0, 0, 9, 13, 16, 0] },
 	
 	// ex-world league
+	{ mcode: 38600, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [4, 9, 12, 15, 0, 0, 9, 12, 15, 0] },
+	{ mcode: 38630, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [3, 6, 12, 15, 0, 0, 6, 11, 15, 0] },
+	{ mcode: 38732, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [3, 7, 10, 14, 0, 0, 6, 10, 14, 0] },
 	{ mcode: 38622, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [2, 7, 12, 15, 0, 0, 7, 12, 15, 0] },
 	{ mcode: 38629, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [3, 7, 12, 16, 0, 0, 7, 12, 16, 0] },
 	
@@ -166,11 +166,11 @@ export const SONGS_WORLD = [
 
 	// default songs (+ misc)
 	{ mcode: 38707, limited_ary: [0, -1, -1, -1, -1, -1, -1, -1, -1, -1], diffLv: [6, 0, 0, 0, 0, 0, 0, 0, 0, 0] },
-	{ mcode: 38663, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [3, 7, 10, 13, 0, 0, 7, 10, 13, 0] },
-	{ mcode: 38660, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [1, 4, 8, 12, 0, 0, 4, 8, 12, 0] },
-	{ mcode: 38688, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [3, 7, 11, 14, 0, 0, 7, 11, 14, 0] },
-	{ mcode: 38672, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [2, 4, 9, 13, 0, 0, 4, 9, 13, 0] },
-	{ mcode: 38662, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [2, 5, 8, 13, 0, 0, 4, 8, 13, 0] },
+	{ mcode: 38663, limited_ary: [0, 0, 0, 0, 2, -1, 0, 0, 0, 2], diffLv: [3, 7, 10, 13, 16, 0, 7, 10, 13, 16] },
+	{ mcode: 38660, limited_ary: [0, 0, 0, 0, 2, -1, 0, 0, 0, 2], diffLv: [1, 4, 8, 12, 15, 0, 4, 8, 12, 15] },
+	{ mcode: 38688, limited_ary: [0, 0, 0, 0, 2, -1, 0, 0, 0, 2], diffLv: [3, 7, 11, 14, 17, 0, 7, 11, 14, 17] },
+	{ mcode: 38672, limited_ary: [0, 0, 0, 0, 2, -1, 0, 0, 0, 2], diffLv: [2, 4, 9, 13, 16, 0, 4, 9, 13, 16] },
+	{ mcode: 38662, limited_ary: [0, 0, 0, 0, 2, -1, 0, 0, 0, 2], diffLv: [2, 5, 8, 13, 15, 0, 4, 8, 13, 15] },
 	{ mcode: 38731, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [1, 3, 9, 13, 0, 0, 3, 9, 12, 0] },
 	{ mcode: 38722, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [2, 6, 10, 14, 0, 0, 6, 10, 14, 0] },
 	{ mcode: 38704, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [1, 4, 9, 12, 0, 0, 4, 9, 12, 0] },
@@ -423,6 +423,14 @@ export const SONGS_OVERRIDE_WORLD = [
 	{ mcode: 37316, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [4, 7, 10, 13, 0, 0, 6, 11, 13, 0] },
 	{ mcode: 37949, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [3, 6, 10, 14, 0, 0, 6, 10, 14, 0] },
 	{ mcode: 38401, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [5, 9, 12, 15, 0, 0, 9, 12, 15, 0] },
+
+	// galaxy brave LUMINOUS / ROCK
+	{ mcode: 38148, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [3, 6, 10, 13, 0, 0, 6, 10, 13, 0] },
+	{ mcode: 38085, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [4, 6, 10, 12, 0, 0, 6, 10, 13, 0] },
+	{ mcode: 37869, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [3, 7, 10, 14, 0, 0, 7, 10, 14, 0] },
+	{ mcode: 38398, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [3, 6, 9, 11, 0, 0, 6, 9, 11, 0] },
+	{ mcode: 459, limited_ary: [0, 0, 0, 0, 0, -1, 0, 0, 0, 0], diffLv: [4, 4, 8, 12, 13, 0, 5, 8, 13, 14] },
+	{ mcode: 37918, limited_ary: [0, 0, 0, 0, -1, -1, 0, 0, 0, -1], diffLv: [2, 8, 10, 13, 0, 0, 8, 10, 14, 0] },
 
 	// Removed songs
 	{ mcode: 38273, limited_ary: [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1], diffLv: [3, 5, 9, 12, 0, 0, 5, 9, 11, 0] },
@@ -924,13 +932,13 @@ export const EVENTS_WORLD = [
 	{ id: 250, no: 0, cond: 1, rwrd: 1207, type: 201, dep: [239, 243, 248] },
 	{ id: 251, no: 0, cond: 1, rwrd: 1208, type: 201, dep: [249] },
 
-	{ id: 252, no: 0, cond: 1, rwrd: 37600, type: 52 },
-	{ id: 253, no: 0, cond: 1, rwrd: 38429, type: 52 },
-	{ id: 254, no: 0, cond: 1, rwrd: 38360, type: 52 },
+	// { id: 252, no: 0, cond: 1, rwrd: 37600, type: 52 },
+	// { id: 253, no: 0, cond: 1, rwrd: 38429, type: 52 },
+	// { id: 254, no: 0, cond: 1, rwrd: 38360, type: 52 },
 	
-	{ id: 255, no: 0, cond: 1, rwrd: 38808, type: 50 },
-	{ id: 256, no: 0, cond: 1, rwrd: 38653, type: 52 },
-	{ id: 257, no: 0, cond: 1, rwrd: 38528, type: 52 },
+	// { id: 255, no: 0, cond: 1, rwrd: 38808, type: 50 },
+	// { id: 256, no: 0, cond: 1, rwrd: 38653, type: 52 },
+	// { id: 257, no: 0, cond: 1, rwrd: 38528, type: 52 },
 
 	{ id: 258, no: 0, cond: 8, rwrd: 38755, type: 27 },
 	{ id: 259, no: 0, cond: 8, rwrd: 38754, type: 27 },
@@ -1039,16 +1047,16 @@ export const EVENTS_WORLD = [
 	{ id: 342, no: 3, cond: 1, rwrd: 38697, type: 90 },
 	{ id: 343, no: 4, cond: 1, rwrd: 38697, type: 90 },
 
-	{ id: 344, no: 0, cond: 1, rwrd: 38819, type: 50 },
-	{ id: 345, no: 0, cond: 1, rwrd: 38820, type: 50 },
-	{ id: 346, no: 0, cond: 1, rwrd: 38818, type: 50 },
-	{ id: 347, no: 0, cond: 1, rwrd: 38817, type: 50 },
+	// { id: 344, no: 0, cond: 1, rwrd: 38819, type: 50 },
+	// { id: 345, no: 0, cond: 1, rwrd: 38820, type: 50 },
+	// { id: 346, no: 0, cond: 1, rwrd: 38818, type: 50 },
+	// { id: 347, no: 0, cond: 1, rwrd: 38817, type: 50 },
 	
-	{ id: 348, no: 0, cond: 1, rwrd: 38816, type: 50 },
-	{ id: 349, no: 0, cond: 1, rwrd: 38816, type: 52 },
-	{ id: 350, no: 0, cond: 1, rwrd: 38813, type: 50 },
-	{ id: 351, no: 0, cond: 1, rwrd: 38815, type: 50 },
-	{ id: 352, no: 0, cond: 1, rwrd: 38814, type: 50 },
+	// { id: 348, no: 0, cond: 1, rwrd: 38816, type: 50 },
+	// { id: 349, no: 0, cond: 1, rwrd: 38816, type: 52 },
+	// { id: 350, no: 0, cond: 1, rwrd: 38813, type: 50 },
+	// { id: 351, no: 0, cond: 1, rwrd: 38815, type: 50 },
+	// { id: 352, no: 0, cond: 1, rwrd: 38814, type: 50 },
 
 	{ id: 353, no: 0, cond: 11, rwrd: 38055, type: 27 },
 	{ id: 354, no: 0, cond: 11, rwrd: 38019, type: 27 },
@@ -1341,6 +1349,79 @@ export const EVENTS_WORLD = [
 	{ id: 584, no: 3, cond: 1, rwrd: 38858, type: 90 },
 	{ id: 585, no: 4, cond: 1, rwrd: 38858, type: 90 },
 
+	{ id: 586, no: 0, cond: 1, rwrd: 38842, type: 50 },
+	{ id: 587, no: 0, cond: 1, rwrd: 38842, type: 52 },
+	{ id: 588, no: 0, cond: 1, rwrd: 38843, type: 50 },
+	{ id: 589, no: 0, cond: 1, rwrd: 38844, type: 50 },
+	{ id: 590, no: 0, cond: 1, rwrd: 38848, type: 50 },
+	{ id: 591, no: 0, cond: 1, rwrd: 38848, type: 52 },
+
+	{ id: 592, no: 0, cond: 1, rwrd: 38850, type: 50 },
+	{ id: 593, no: 0, cond: 1, rwrd: 38851, type: 50 },
+	{ id: 594, no: 0, cond: 1, rwrd: 38855, type: 50 },
+	{ id: 595, no: 0, cond: 1, rwrd: 38856, type: 50 },
+	{ id: 596, no: 0, cond: 1, rwrd: 38860, type: 50 },
+	{ id: 597, no: 0, cond: 1, rwrd: 38861, type: 50 },
+	{ id: 598, no: 0, cond: 1, rwrd: 38862, type: 50 },
+	{ id: 599, no: 0, cond: 1, rwrd: 38866, type: 50 },
+	{ id: 600, no: 0, cond: 1, rwrd: 38859, type: 50 },
+	{ id: 601, no: 0, cond: 1, rwrd: 38859, type: 52 },
+
+	{ id: 602, no: 0, cond: 1, rwrd: 471, type: 52 },
+	{ id: 603, no: 0, cond: 1, rwrd: 36864, type: 52 },
+	{ id: 604, no: 0, cond: 1, rwrd: 25, type: 52 },
+	{ id: 605, no: 0, cond: 1, rwrd: 182, type: 52 },
+	{ id: 606, no: 0, cond: 1, rwrd: 154, type: 52 },
+	{ id: 607, no: 0, cond: 1, rwrd: 332, type: 52 },
+	{ id: 608, no: 0, cond: 1, rwrd: 14, type: 52 },
+	{ id: 609, no: 0, cond: 1, rwrd: 129, type: 52 },
+	{ id: 610, no: 0, cond: 1, rwrd: 37126, type: 52 },
+	{ id: 611, no: 0, cond: 1, rwrd: 36877, type: 52 },
+
+	{ id: 612, no: 0, cond: 1, rwrd: 37266, type: 52 },
+	{ id: 613, no: 0, cond: 1, rwrd: 184, type: 52 },
+	{ id: 614, no: 0, cond: 1, rwrd: 440, type: 52 },
+	{ id: 615, no: 0, cond: 1, rwrd: 462, type: 52 },
+	{ id: 616, no: 0, cond: 1, rwrd: 429, type: 52 },
+	{ id: 617, no: 0, cond: 1, rwrd: 37188, type: 52 },
+	{ id: 618, no: 0, cond: 1, rwrd: 222, type: 52 },
+	{ id: 619, no: 0, cond: 1, rwrd: 441, type: 52 },
+	{ id: 620, no: 0, cond: 1, rwrd: 45, type: 52 },
+	{ id: 621, no: 0, cond: 1, rwrd: 43, type: 52 },
+
+	{ id: 622, no: 0, cond: 1, rwrd: 137, type: 52 },
+	{ id: 623, no: 0, cond: 1, rwrd: 360, type: 52 },
+	{ id: 624, no: 0, cond: 1, rwrd: 333, type: 52 },
+	{ id: 625, no: 0, cond: 1, rwrd: 58, type: 52 },
+	{ id: 626, no: 0, cond: 1, rwrd: 299, type: 52 },
+	{ id: 627, no: 0, cond: 1, rwrd: 159, type: 52 },
+	{ id: 628, no: 0, cond: 1, rwrd: 24586, type: 52 },
+	{ id: 629, no: 0, cond: 1, rwrd: 474, type: 52 },
+	{ id: 630, no: 0, cond: 1, rwrd: 467, type: 52 },
+	{ id: 631, no: 0, cond: 1, rwrd: 36873, type: 52 },
+
+	{ id: 632, no: 0, cond: 1, rwrd: 124, type: 52 },
+	{ id: 633, no: 0, cond: 1, rwrd: 361, type: 52 },
+	{ id: 634, no: 0, cond: 1, rwrd: 32768, type: 52 },
+	{ id: 635, no: 0, cond: 1, rwrd: 235, type: 52 },
+	{ id: 636, no: 0, cond: 1, rwrd: 185, type: 52 },
+	{ id: 637, no: 0, cond: 1, rwrd: 33670, type: 52 },
+	{ id: 638, no: 0, cond: 1, rwrd: 415, type: 52 },
+	{ id: 639, no: 0, cond: 1, rwrd: 36882, type: 52 },
+	{ id: 640, no: 0, cond: 1, rwrd: 36865, type: 52 },
+	{ id: 641, no: 0, cond: 1, rwrd: 37255, type: 52 },
+
+	{ id: 642, no: 0, cond: 1, rwrd: 237, type: 52 },
+	{ id: 643, no: 0, cond: 1, rwrd: 342, type: 52 },
+	{ id: 644, no: 0, cond: 1, rwrd: 36869, type: 52 },
+	{ id: 645, no: 0, cond: 1, rwrd: 24576, type: 52 },
+	{ id: 646, no: 0, cond: 1, rwrd: 442, type: 52 },
+	{ id: 647, no: 0, cond: 1, rwrd: 128, type: 52 },
+	{ id: 648, no: 0, cond: 1, rwrd: 36876, type: 52 },
+	{ id: 649, no: 0, cond: 1, rwrd: 36916, type: 52 },
+	{ id: 650, no: 0, cond: 1, rwrd: 156, type: 52 },
+	{ id: 651, no: 0, cond: 1, rwrd: 36878, type: 52 },
+
 	{ id: 652, no: 0, cond: 1, rwrd: 1254, type: 201 },
 	{ id: 653, no: 0, cond: 1, rwrd: 38911, type: 17 },
 	{ id: 654, no: 0, cond: 1, rwrd: 38912, type: 17 },
@@ -1365,9 +1446,61 @@ export const EVENTS_WORLD = [
 	{ id: 668, no: 1, cond: 500000, rwrd: 38910, type: 25 },
 	{ id: 669, no: 2, cond: 1000000, rwrd: 38910, type: 25 },
 	{ id: 670, no: 3, cond: 2000000, rwrd: 38910, type: 25 },
+
+	{ id: 671, no: 0, cond: 20, rwrd: 38663, type: 27 },
+	{ id: 672, no: 0, cond: 20, rwrd: 38660, type: 27 },
+	{ id: 673, no: 0, cond: 20, rwrd: 38662, type: 27 },
+	{ id: 674, no: 0, cond: 20, rwrd: 38672, type: 27 },
+	{ id: 675, no: 0, cond: 20, rwrd: 38688, type: 27 },
+
+	{ id: 676, no: 4, cond: 3000000, rwrd: 38663, type: 25 },
+	{ id: 677, no: 4, cond: 3000000, rwrd: 38660, type: 25 },
+	{ id: 678, no: 4, cond: 3000000, rwrd: 38662, type: 25 },
+	{ id: 679, no: 0, cond: 1, rwrd: 1259, type: 201, dep: [676, 677, 678] },
+	{ id: 680, no: 4, cond: 3000000, rwrd: 38672, type: 25, dep: [676, 677, 678] },
+	{ id: 681, no: 0, cond: 1, rwrd: 1259, type: 201, dep: [680] },
+	{ id: 682, no: 4, cond: 3000000, rwrd: 38688, type: 25, dep: [680] },
+
+	{ id: 683, no: 0, cond: 1, rwrd: 38914, type: 90 },
+	{ id: 684, no: 1, cond: 1, rwrd: 38914, type: 90 },
+	{ id: 685, no: 2, cond: 1, rwrd: 38914, type: 90 },
+	{ id: 686, no: 3, cond: 1, rwrd: 38914, type: 90 },
+	{ id: 687, no: 4, cond: 1, rwrd: 38914, type: 90 },
+
+	{ id: 688, no: 0, cond: 21, rwrd: 38915, type: 27 },
+	{ id: 689, no: 0, cond: 21, rwrd: 38917, type: 27 },
+
+	{ id: 690, no: 0, cond: 1, rwrd: 38915, type: 25 },
+	{ id: 691, no: 1, cond: 500000, rwrd: 38915, type: 25 },
+	{ id: 692, no: 2, cond: 1000000, rwrd: 38915, type: 25 },
+	{ id: 693, no: 3, cond: 2000000, rwrd: 38915, type: 25 },
+
+	{ id: 694, no: 0, cond: 1, rwrd: 38917, type: 25 },
+	{ id: 695, no: 1, cond: 500000, rwrd: 38917, type: 25 },
+	{ id: 696, no: 2, cond: 1000000, rwrd: 38917, type: 25 },
+	{ id: 697, no: 3, cond: 2000000, rwrd: 38917, type: 25 },
+
+	{ id: 698, no: 0, cond: 1, rwrd: 38918, type: 90 },
+	{ id: 699, no: 1, cond: 1, rwrd: 38918, type: 90 },
+	{ id: 700, no: 2, cond: 1, rwrd: 38918, type: 90 },
+	{ id: 701, no: 3, cond: 1, rwrd: 38918, type: 90 },
+	{ id: 702, no: 4, cond: 1, rwrd: 38918, type: 90 },
+
+	{ id: 703, no: 0, cond: 22, rwrd: 38925, type: 27 },
+	{ id: 704, no: 0, cond: 22, rwrd: 38916, type: 27 },
+
+	{ id: 705, no: 0, cond: 1, rwrd: 38925, type: 25 },
+	{ id: 706, no: 1, cond: 500000, rwrd: 38925, type: 25 },
+	{ id: 707, no: 2, cond: 1000000, rwrd: 38925, type: 25 },
+	{ id: 708, no: 3, cond: 2000000, rwrd: 38925, type: 25 },
+
+	{ id: 709, no: 0, cond: 1, rwrd: 38916, type: 25 },
+	{ id: 710, no: 1, cond: 500000, rwrd: 38916, type: 25 },
+	{ id: 711, no: 2, cond: 1000000, rwrd: 38916, type: 25 },
+	{ id: 712, no: 3, cond: 2000000, rwrd: 38916, type: 25 },
 ]
 
-export const LEAGUE_SEASON = 14
+export const LEAGUE_SEASON = 15
 export const LEAGUE_GOLD_BORDER_MCODE = 0
 export const LEAGUE_WORLD = [
 	{
@@ -1458,6 +1591,15 @@ export const LEAGUE_WORLD = [
 		start: BigInt(Date.parse('14 Nov 2026 01:00:00 GMT')),
 		end: BigInt(Date.parse('12 Dec 2026 08:00:00 GMT')),
 		summary: BigInt(Date.parse('12 Dec 2026 09:00:00 GMT')),
+		advanceBorder: [150000, 175000, 500000]
+	},
+	{
+		id: 15,
+		name: "第15回 WORLD LEAGUE",
+		nameEng: "The 15th WORLD LEAGUE",
+		start: BigInt(Date.parse('13 Dec 2026 01:00:00 GMT')),
+		end: BigInt(Date.parse('11 Jan 2027 08:00:00 GMT')),
+		summary: BigInt(Date.parse('11 Jan 2027 09:00:00 GMT')),
 		advanceBorder: [150000, 175000, 500000]
 	}
 ]
@@ -1688,7 +1830,6 @@ export const GALAXY_BRAVE = [
 				mcode: 38688,
 				defaultFlare: 3,
 				difficultyTarget: [1, 1, 1, 1, 0]
-
 			},
 			{
 				pointer: 3,
@@ -1729,7 +1870,6 @@ export const GALAXY_BRAVE = [
 				mcode: 38365,
 				defaultFlare: 3,
 				difficultyTarget: [1, 1, 1, 1, 0]
-
 			},
 			{
 				pointer: 3,
@@ -1770,7 +1910,6 @@ export const GALAXY_BRAVE = [
 				mcode: 37530,
 				defaultFlare: 3,
 				difficultyTarget: [1, 1, 1, 1, 0]
-
 			},
 			{
 				pointer: 3,
@@ -1811,7 +1950,6 @@ export const GALAXY_BRAVE = [
 				mcode: 38010,
 				defaultFlare: 3,
 				difficultyTarget: [1, 1, 1, 1, 0]
-
 			},
 			{
 				pointer: 3,
@@ -1852,7 +1990,6 @@ export const GALAXY_BRAVE = [
 				mcode: 38340,
 				defaultFlare: 3,
 				difficultyTarget: [1, 1, 1, 1, 0]
-
 			},
 			{
 				pointer: 3,
@@ -1893,7 +2030,6 @@ export const GALAXY_BRAVE = [
 				mcode: 38401,
 				defaultFlare: 3,
 				difficultyTarget: [1, 1, 1, 1, 0]
-
 			},
 			{
 				pointer: 3,
@@ -1906,6 +2042,86 @@ export const GALAXY_BRAVE = [
 				pointer: 4,
 				pointerType: 3,
 				mcode: 38858,
+				defaultFlare: 5,
+				difficultyTarget: [0, 0, 0, 0, 1]
+			}
+		]
+	},
+	{
+		id: 12,
+		trials: [
+			{
+				pointer: 0,
+				pointerType: 1,
+				mcode: 38148,
+				defaultFlare: 3,
+				difficultyTarget: [1, 1, 1, 1, 0]
+			},
+			{
+				pointer: 1,
+				pointerType: 1,
+				mcode: 38085,
+				defaultFlare: 3,
+				difficultyTarget: [1, 1, 1, 1, 0]
+			},
+			{
+				pointer: 2,
+				pointerType: 1,
+				mcode: 37869,
+				defaultFlare: 3,
+				difficultyTarget: [1, 1, 1, 1, 0]
+			},
+			{
+				pointer: 3,
+				pointerType: 2,
+				mcode: 38914,
+				defaultFlare: 5,
+				difficultyTarget: [1, 1, 1, 1, 0]
+			},
+			{
+				pointer: 4,
+				pointerType: 3,
+				mcode: 38914,
+				defaultFlare: 5,
+				difficultyTarget: [0, 0, 0, 0, 1]
+			}
+		]
+	},
+	{
+		id: 13,
+		trials: [
+			{
+				pointer: 0,
+				pointerType: 1,
+				mcode: 38398,
+				defaultFlare: 3,
+				difficultyTarget: [1, 1, 1, 1, 0]
+			},
+			{
+				pointer: 1,
+				pointerType: 1,
+				mcode: 459,
+				defaultFlare: 3,
+				difficultyTarget: [1, 1, 1, 1, 0]
+			},
+			{
+				pointer: 2,
+				pointerType: 1,
+				mcode: 37918,
+				defaultFlare: 3,
+				difficultyTarget: [1, 1, 1, 1, 0]
+			},
+			{
+				pointer: 3,
+				pointerType: 2,
+				mcode: 38918,
+				defaultFlare: 5,
+				difficultyTarget: [1, 1, 1, 1, 0]
+			},
+			{
+				pointer: 4,
+				pointerType: 3,
+				mcode: 38918,
 				defaultFlare: 5,
 				difficultyTarget: [0, 0, 0, 0, 1]
 			}
