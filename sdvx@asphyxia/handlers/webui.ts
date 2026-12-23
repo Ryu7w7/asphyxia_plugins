@@ -56,7 +56,13 @@ const translate_table = {
       '瀑': 'À',
       '疉': 'Ö',
       '鑒': '₩',
-      "麌": 'ó'
+      '麌': 'ó',
+      '糶': '⁽',
+      '矚': 'ଘ',
+      '鱶': '˙',
+      '纛': '꒳',
+      '鱧': 'ଓ',
+      '讙': '⁾'
 }
 
 export const updateProfile = async (data: {
@@ -82,6 +88,7 @@ export const updateProfile = async (data: {
   skilltitle?: string;
   creatorItem?: string;
   version_select?: string;
+  blasterPass?: string;
 }) => {
   if (data.refid == null) return;
 
@@ -116,6 +123,8 @@ export const updateProfile = async (data: {
     const validCreatorItem = parseInt(data.creatorItem);
     if (!_.isNaN(validCreatorItem)) update.creatorItem = validCreatorItem;
   }
+
+  update.blasterPass = Number(data.blasterPass === 'on');
 
   if (data.bgm && data.bgm.length > 0) {
     const validBGM = parseInt(data.bgm);
@@ -272,7 +281,7 @@ export const copyResourcesFromGame = async (data: {}, send: WebUISend) => {
       let mdb = U.parseXML(U.DecodeString(await IO.ReadFile('./webui/asset/uploads/' + ver + '_mdb.xml'), "shift_jis"), false)
       mdb.mdb.music.forEach(musicValue => {
         let distributionDate = (ver > 1) ? musicValue.info.distribution_date['@content'][0].toString() : ''
-        let songTitleClean = (ver > 0 && ver < 2) ? '' : musicValue.info.title_name['@content'].replace(/[龕釁驩曦齷骭齶彜罇雋鬻鬥鬆曩驫齲騫趁鬮盥隍頽餮黻蔕闃饌煢鑷墸鹹瀑疉鑒麌]/g, m => translate_table[m])
+        let songTitleClean = (ver > 0 && ver < 2) ? '' : musicValue.info.title_name['@content'].replace(/[龕釁驩曦齷骭齶彜罇雋鬻鬥鬆曩驫齲騫趁鬮盥隍頽餮黻蔕闃饌煢鑷墸鹹瀑疉鑒麌糶矚鱶纛鱧讙]/g, m => translate_table[m])
         let levelDiv = (ver > 0 && ver < 6) ? 1 : (musicValue.difficulty.exhaust.difnum['@content'][0].toString().length === 3) ? 10 : 1
         if(ver === 7) levelDiv = 10
         let ind = prevAssetMdb['mdb']['music'].findIndex(item => parseInt(item['id']) == parseInt(musicValue['@attr'].id))
@@ -590,15 +599,17 @@ export const copyResourcesFromGame = async (data: {}, send: WebUISend) => {
     if(IO.Exists(U.GetConfig('sdvx_eg_root_dir') + "/data/others/appeal_card.xml")) {
       let apCardData = U.parseXML(U.DecodeString(await IO.ReadFile(U.GetConfig('sdvx_eg_root_dir') + "/data/others/appeal_card.xml"), "shift_jis"), false)
       for(const apCard of apCardData.appeal_card_data.card) {
-        if(apCardJsonData.appeal_card_data.card.find(ap => ap['@id'] === apCard['@attr'].id) == undefined) {
-          logLine("[ap_card] adding to json: " + apCard['@attr'].id + " - " + apCard.info['title']['@content'])
-          apCardJsonData.appeal_card_data.card.push({"@id": apCard['@attr'].id, "info": {"texture": apCard.info['texture']['@content'], "title": apCard.info['title']['@content']}})
-          newAPCardData.push(apCard['@attr'].id + ": " + apCard.info['texture']['@content'] + "(" + apCard.info['title']['@content'] + ")")
-        }
-        if(!IO.Exists('webui/asset/ap_card/' + apCard.info['texture']['@content'] + '.png') && !IO.Exists('webui/asset/ap_card/' + apCard.info['texture']['@content'] + '.jpg')) {
-          logLine("[ap_card] copying " + apCard.info['texture']['@content'] + '.png')
-          let fileToWrite = await IO.ReadFile(U.GetConfig('sdvx_eg_root_dir') + "/data/graphics/ap_card/" + apCard.info['texture']['@content'] + ".png")
-          IO.WriteFile('webui/asset/ap_card/' + apCard.info['texture']['@content'] + '.png', fileToWrite)
+        if(IO.Exists(U.GetConfig('sdvx_eg_root_dir') + "/data/graphics/ap_card/" + apCard.info['texture']['@content'] + ".png")) {
+          if(apCardJsonData.appeal_card_data.card.find(ap => ap['@id'] === apCard['@attr'].id) == undefined) {
+            logLine("[ap_card] adding to json: " + apCard['@attr'].id + " - " + apCard.info['title']['@content'])
+            apCardJsonData.appeal_card_data.card.push({"@id": apCard['@attr'].id, "info": {"texture": apCard.info['texture']['@content'], "title": apCard.info['title']['@content']}})
+            newAPCardData.push(apCard['@attr'].id + ": " + apCard.info['texture']['@content'] + "(" + apCard.info['title']['@content'] + ")")
+          }
+          if(!IO.Exists('webui/asset/ap_card/' + apCard.info['texture']['@content'] + '.png') && !IO.Exists('webui/asset/ap_card/' + apCard.info['texture']['@content'] + '.jpg')) {
+            logLine("[ap_card] copying " + apCard.info['texture']['@content'] + '.png')
+            let fileToWrite = await IO.ReadFile(U.GetConfig('sdvx_eg_root_dir') + "/data/graphics/ap_card/" + apCard.info['texture']['@content'] + ".png")
+            IO.WriteFile('webui/asset/ap_card/' + apCard.info['texture']['@content'] + '.png', fileToWrite)
+          }
         }
       }
       apCardJsonData.appeal_card_data.card.sort(function(a, b){return parseInt(a['@id']) - parseInt(b['@id'])})
